@@ -4,7 +4,7 @@
 
 - Treemagotchi Chatbot
 - Karte Open Streetmap (mapbox)
-  - Google Maps UI (Material Design) + 
+  - Google Maps UI (Material Design) + Eigenes UI Overlay
   - Standort
   - Filterfunktionen (Bspw.: Welchem Baum geht es in meinem Umkreis schlecht?)
   - Routenführung
